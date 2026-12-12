@@ -29,4 +29,4 @@ https://github.com/godspeedglory/zakrivayuschiy-teg-ad
 
 ## Опубликованный сайт
 
-https://lopouhina.github.io/zakrivayuschiy-teg-ad/
+https://godspeedglory.github.io/zakrivayuschiy-teg-ad/
